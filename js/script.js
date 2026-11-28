@@ -89,7 +89,7 @@ const initializePortfolio = () => {
         contactFormStatus.textContent = 'Message envoyé avec succès.';
         contactFormStatus.className = 'contact-form__status is-success';
       } catch (error) {
-        contactFormStatus.textContent = 'Impossible d’envoyer le message. Réessaie plus tard.';
+        contactFormStatus.textContent = 'Impossible d’envoyer le message. Réessayez plus tard.';
         contactFormStatus.className = 'contact-form__status is-error';
       } finally {
         submitButton.disabled = false;
